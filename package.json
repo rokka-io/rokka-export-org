@@ -1,0 +1,27 @@
+{
+  "name": "rokka-export-org",
+  "version": "1.0.0",
+  "description": "Download every source image of a rokka organization into a local directory, restartably",
+  "main": "src/client.js",
+  "scripts": {
+    "export": "node --env-file=.env bin/export-org.js",
+    "export:dry": "node --env-file=.env bin/export-org.js --dry-run",
+    "test": "node test/naming.test.js && node test/e2e.test.js",
+    "test:unit": "node test/naming.test.js",
+    "test:e2e": "node test/e2e.test.js",
+    "mock": "node test/mock-rokka.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "rokka",
+    "export",
+    "backup"
+  ],
+  "author": "Liip AG",
+  "license": "MIT",
+  "dependencies": {
+    "rokka": "^4.3.0"
+  }
+}
