@@ -17,9 +17,14 @@ jobs:
       matrix:
         # macOS runs on APFS, which folds case and Unicode normalization;
         # the naming collision tests only bite for real there.
-        os: [ubuntu-latest, macos-latest]
+        # The filesystem behaviour does not depend on the Node version, so
+        # macOS runs only on the minimum: its hosted runners are scarce.
+        os: [ubuntu-latest]
         # 22 is the minimum in package.json "engines".
         node: [22, 24, 26]
+        include:
+          - os: macos-latest
+            node: 22
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
