@@ -1,5 +1,7 @@
 # rokka-export-org
 
+[![test](https://github.com/rokka-io/rokka-export-org/actions/workflows/test.yml/badge.svg)](https://github.com/rokka-io/rokka-export-org/actions/workflows/test.yml)
+
 Download **every source image** of a rokka organization into a local directory,
 with its **metadata** alongside it.
 
